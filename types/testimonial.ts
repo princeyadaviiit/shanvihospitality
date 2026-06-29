@@ -7,7 +7,7 @@ export interface Testimonial {
   id: string;
   customer_name: string;
   trip_name: string;
-  rating: number;            // 1-5
+  rating: number; // 1-5
   review_text: string;
   review_highlights?: string[];
   date?: string;

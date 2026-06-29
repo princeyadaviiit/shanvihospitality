@@ -8,6 +8,6 @@ export interface Service {
   name: string;
   short_description: string;
   long_description: string;
-  icon_suggestion: string;   // Lucide icon name
+  icon_suggestion: string; // Lucide icon name
   sub_services?: string[];
 }

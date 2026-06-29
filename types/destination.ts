@@ -6,9 +6,9 @@
 export interface Destination {
   id: string;
   name: string;
-  state?: string;            // For domestic destinations
-  country?: string;          // For international destinations
-  type: string[];            // e.g., ["Pilgrimage", "Wildlife"]
+  state?: string; // For domestic destinations
+  country?: string; // For international destinations
+  type: string[]; // e.g., ["Pilgrimage", "Wildlife"]
   highlights: string[];
   image_url: string;
   description?: string;
