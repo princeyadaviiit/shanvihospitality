@@ -12,8 +12,8 @@ import path from 'path';
 import type { Package } from '@/types/package';
 import type { Service } from '@/types/service';
 
-// Path to the content directory (one level up from project root)
-const CONTENT_DIR = path.join(process.cwd(), '..', 'shanvi_website_content');
+// Path to the content directory (now inside the project for deployment)
+const CONTENT_DIR = path.join(process.cwd(), 'content');
 
 /**
  * Generic function to load and parse a JSON file
